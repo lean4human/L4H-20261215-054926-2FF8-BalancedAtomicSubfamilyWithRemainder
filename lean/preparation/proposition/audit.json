@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first child at most twice the threshold has size greater than the threshold because it is chosen as the larger child.",
+      "clause": "balanced-subfamily",
+      "conclusion": "The subfamily has the size interval, its complement has the stated cardinality, and outside multiplicities are preserved in the core-atomic case.",
+      "definitions": "The positive-order recursive atomic predicate uses unions across an overlap of exactly d labels, and the remainder is set difference.",
+      "dependencies": "The leaf count is the ground-set size minus d and additive at disjoint subfamily splits.",
+      "hypotheses": "The dimension is at least two and the size threshold allows descent to a leaf below twice the prescribed fraction.",
+      "nonvacuity": "The larger-child path ends at the simplex leaf of size d plus one, which the threshold can put below twice the fraction.",
+      "quantifiers": "For each dimension and every fixed a strictly between zero and one half, all large labelled atomic families have the stated subfamily.",
+      "scope_and_credit": "Dubin and Peled state the balanced-subfamily and incidence preservation result in Lemma 5.3.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1f1bbcbb19cbca87cce13930eefbfb56af5c2bc534f8503d392f777da0348213",
+  "repository": "lean4human/L4H-20261215-054926-2FF8-BalancedAtomicSubfamilyWithRemainder",
+  "reviewer_operation": "site-review-lpiJ85GucSK415wqN4VQDahV4l_N842Wtcp8kVGcXeA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For each dimension and every fixed a strictly between zero and one half, all large labelled atomic families have the stated subfamily. The subfamily has the size interval, its complement has the stated cardinality, and outside multiplicities are preserved in the core-atomic case. The leaf count is the ground-set size minus d and additive at disjoint subfamily splits. Dubin and Peled state the balanced-subfamily and incidence preservation result in Lemma 5.3.",
+  "source_digest": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7",
+  "target_id": "proposition"
+}

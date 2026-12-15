@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Lemma 5.3. Fix 0 < a < 1/2. For all sufficiently large k, every atomic family F on\n[k] contains an atomic subfamily Hon a set S whose size s satisfies ak ≤s≤2ak. The\nremainder F\\Hhas k−s members. If Fis core-atomic, then every vertex outside S\nbelongs to at least two members of the remainder.",
+      "id": "balanced-subfamily",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 2 ≤ d → ∀ a : ℝ, 0 < a → a < 1/2 →\n    ∃ N : ℕ, ∀ k ≥ N, ∀ F : Finset (Finset (Fin k)), DubinPeled.Atomic d Finset.univ F →\n      ∃ S : Finset (Fin k), ∃ H ⊆ F, DubinPeled.Atomic d S H ∧\n        a*k ≤ S.card ∧ (S.card : ℝ) ≤ 2*a*k ∧ (F \\ H).card = k - S.card ∧\n        ((∀ v, 2 ≤ (F.filter (v ∈ ·)).card) →\n          ∀ v ∉ S, 2 ≤ ((F \\ H).filter (v ∈ ·)).card)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-fb85e4b0c4d2dfd7f3f277181d38ba96ea1c5521",
+  "reading": {
+    "en": {
+      "contribution": "A balanced subfamily of an atomic family.",
+      "credit": "Dubin and Peled prove Lemma 5.3 by descending a decomposition tree.",
+      "motivation": "Counting core-atomic families requires controlling the vertices outside a selected piece.",
+      "statement": "For all sufficiently large $k$, every atomic family $F$ on $k$ vertices contains an atomic subfamily $H$ on a set $S$ of size $ak\\le s\\le 2ak$. Exactly $k-s$ members remain. If every vertex belongs to at least two members of $F$, every vertex outside $S$ belongs to at least two remaining members.",
+      "title": "A balanced subfamily of an atomic family"
+    },
+    "zh": {
+      "contribution": "原子族中的均衡子族。",
+      "credit": "Dubin 和 Peled 在引理 5.3 中沿分解树向下选取子族。",
+      "motivation": "枚举核心原子族时，需要控制所选子族以外的顶点。",
+      "statement": "对充分大的 $k$，任意 $k$ 个顶点上的原子族 $F$ 都包含底集为 $S$ 的原子子族 $H$，其中 $ak\\le s=|S|\\le 2ak$。去掉 $H$ 后恰余 $k-s$ 个成员。若每个顶点至少属于 $F$ 的两个成员，则 $S$ 外每个顶点仍至少属于两个剩余成员。",
+      "title": "原子族中的均衡子族"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-054926-2FF8-BalancedAtomicSubfamilyWithRemainder",
+  "review_scope": {
+    "boundary_cases": "The threshold may depend on the fixed dimension and the real parameter.",
+    "correspondence": {
+      "conclusion": "For all sufficiently large $k$, every atomic family $F$ on $k$ vertices contains an atomic subfamily $H$ on a set $S$ of size $ak\\le s\\le 2ak$. Exactly $k-s$ members remain. If every vertex belongs to at least two members of $F$, every vertex outside $S$ belongs to at least two remaining members.",
+      "correspondence": "The inductive constructors build both sides recursively. Set difference counts remaining members and filters count incidences.",
+      "definitions": "Fix an integer $d\\ge2$ and $0<a<1/2$. An atomic family on a set of size $d+1$ consists of the whole set alone. Larger atomic families are unions of two atomic families on proper subsets covering the ground set and intersecting in exactly $d$ vertices.",
+      "hypotheses": "Each child has at least d+1 vertices by induction. An intersection of size d makes both children proper.",
+      "reviewer": "site-review-lpiJ85GucSK415wqN4VQDahV4l_N842Wtcp8kVGcXeA",
+      "scope": "p. 17, Lemma 5.3",
+      "source_statement": "Lemma 5.3. Fix 0 < a < 1/2. For all sufficiently large k, every atomic family F on\n[k] contains an atomic subfamily Hon a set S whose size s satisfies ak ≤s≤2ak. The\nremainder F\\Hhas k−s members. If Fis core-atomic, then every vertex outside S\nbelongs to at least two members of the remainder."
+    },
+    "dependencies": "Finset and real arithmetic.",
+    "domains": "Finite sets on Fin k and real scale a.",
+    "nonvacuity": "Gluing a new leaf along d existing vertices extends any atomic family by one vertex.",
+    "preparer": "site-publication-fb85e4b0c4d2dfd7f3f277181d38ba96ea1c5521",
+    "reviewer": "site-review-lpiJ85GucSK415wqN4VQDahV4l_N842Wtcp8kVGcXeA",
+    "source_sha256": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7",
+    "target_digest": "587085c8b6eb23177187fabeafc7ebe370ad9e83e9aa408b8e839aea0ef1e62f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oren Dubin",
+      "Yuval Peled"
+    ],
+    "locator": "p. 17, Lemma 5.3",
+    "path": "README.md",
+    "prior_credit": "Dubin and Peled prove Lemma 5.3 by descending a decomposition tree.",
+    "revision": "fb85e4b0c4d2dfd7f3f277181d38ba96ea1c5521",
+    "sha256": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7"
+  },
+  "source_digest": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7",
+  "sources": {
+    "README.md": {
+      "sha256": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Finset\n\nvariable {α : Type} [DecidableEq α]\n\ninductive DubinPeled.Atomic (d : ℕ) : Finset α → Finset (Finset α) → Prop where\n  | leaf (V : Finset α) (size : V.card = d + 1) : DubinPeled.Atomic d V {V}\n  | split {U V : Finset α} {F H : Finset (Finset α)}\n      (left : DubinPeled.Atomic d U F) (right : DubinPeled.Atomic d V H)\n      (overlap : (U ∩ V).card = d) : DubinPeled.Atomic d (U ∪ V) (F ∪ H)\n\n\ndef wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 2 ≤ d → ∀ a : ℝ, 0 < a → a < 1/2 →\n    ∃ N : ℕ, ∀ k ≥ N, ∀ F : Finset (Finset (Fin k)), DubinPeled.Atomic d Finset.univ F →\n      ∃ S : Finset (Fin k), ∃ H ⊆ F, DubinPeled.Atomic d S H ∧\n        a*k ≤ S.card ∧ (S.card : ℝ) ≤ 2*a*k ∧ (F \\ H).card = k - S.card ∧\n        ((∀ v, 2 ≤ (F.filter (v ∈ ·)).card) →\n          ∀ v ∉ S, 2 ≤ ((F \\ H).filter (v ∈ ·)).card)",
+    "state": "preparing",
+    "target_digest": "587085c8b6eb23177187fabeafc7ebe370ad9e83e9aa408b8e839aea0ef1e62f"
+  },
+  "target_id": "proposition"
+}
