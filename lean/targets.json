@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-054926-2FF8-BalancedAtomicSubfamilyWithRemainder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "587085c8b6eb23177187fabeafc7ebe370ad9e83e9aa408b8e839aea0ef1e62f",
+      "source": {
+        "revision": "fb85e4b0c4d2dfd7f3f277181d38ba96ea1c5521",
+        "path": "README.md",
+        "sha256": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7",
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 17, Lemma 5.3",
+        "prior_credit": "Dubin and Peled prove Lemma 5.3 by descending a decomposition tree."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all sufficiently large $k$, every atomic family $F$ on $k$ vertices contains an atomic subfamily $H$ on a set $S$ of size $ak\\le s\\le 2ak$. Exactly $k-s$ members remain. If every vertex belongs to at least two members of $F$, every vertex outside $S$ belongs to at least two remaining members.",
+          "title": "A balanced subfamily of an atomic family",
+          "value": "The split retains an exact count for enumeration."
+        },
+        "zh": {
+          "statement": "对充分大的 $k$，任意 $k$ 个顶点上的原子族 $F$ 都包含底集为 $S$ 的原子子族 $H$，其中 $ak\\le s=|S|\\le 2ak$。去掉 $H$ 后恰余 $k-s$ 个成员。若每个顶点至少属于 $F$ 的两个成员，则 $S$ 外每个顶点仍至少属于两个剩余成员。",
+          "title": "原子族中的均衡子族",
+          "value": "该分解给出枚举所需的精确余集大小。"
+        }
+      }
+    }
+  }
 }
