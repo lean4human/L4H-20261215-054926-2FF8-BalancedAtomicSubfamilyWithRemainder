@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "587085c8b6eb23177187fabeafc7ebe370ad9e83e9aa408b8e839aea0ef1e62f",
-      "source": {
-        "revision": "fb85e4b0c4d2dfd7f3f277181d38ba96ea1c5521",
-        "path": "README.md",
-        "sha256": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7",
-        "authors": [
-          "Oren Dubin",
-          "Yuval Peled"
-        ],
-        "locator": "p. 17, Lemma 5.3",
-        "prior_credit": "Dubin and Peled prove Lemma 5.3 by descending a decomposition tree."
-      },
       "reading": {
         "en": {
           "statement": "For all sufficiently large $k$, every atomic family $F$ on $k$ vertices contains an atomic subfamily $H$ on a set $S$ of size $ak\\le s\\le 2ak$. Exactly $k-s$ members remain. If every vertex belongs to at least two members of $F$, every vertex outside $S$ belongs to at least two remaining members.",
@@ -36,7 +23,44 @@
           "title": "原子族中的均衡子族",
           "value": "该分解给出枚举所需的精确余集大小。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The threshold may depend on the fixed dimension and the real parameter.",
+        "correspondence": {
+          "conclusion": "For all sufficiently large $k$, every atomic family $F$ on $k$ vertices contains an atomic subfamily $H$ on a set $S$ of size $ak\\le s\\le 2ak$. Exactly $k-s$ members remain. If every vertex belongs to at least two members of $F$, every vertex outside $S$ belongs to at least two remaining members.",
+          "correspondence": "The inductive constructors build both sides recursively. Set difference counts remaining members and filters count incidences.",
+          "definitions": "Fix an integer $d\\ge2$ and $0<a<1/2$. An atomic family on a set of size $d+1$ consists of the whole set alone. Larger atomic families are unions of two atomic families on proper subsets covering the ground set and intersecting in exactly $d$ vertices.",
+          "hypotheses": "Each child has at least d+1 vertices by induction. An intersection of size d makes both children proper.",
+          "reviewer": "site-review-lpiJ85GucSK415wqN4VQDahV4l_N842Wtcp8kVGcXeA",
+          "scope": "p. 17, Lemma 5.3",
+          "source_statement": "Lemma 5.3. Fix 0 < a < 1/2. For all sufficiently large k, every atomic family F on\n[k] contains an atomic subfamily Hon a set S whose size s satisfies ak ≤s≤2ak. The\nremainder F\\Hhas k−s members. If Fis core-atomic, then every vertex outside S\nbelongs to at least two members of the remainder."
+        },
+        "dependencies": "Finset and real arithmetic.",
+        "domains": "Finite sets on Fin k and real scale a.",
+        "evidence": {
+          "audit_sha256": "f8e16d96c04fb71f5416e7495b1727b8d9808e8ccc9a2fc30de0aacc9318cced",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1f1bbcbb19cbca87cce13930eefbfb56af5c2bc534f8503d392f777da0348213"
+        },
+        "nonvacuity": "Gluing a new leaf along d existing vertices extends any atomic family by one vertex.",
+        "preparer": "site-publication-fb85e4b0c4d2dfd7f3f277181d38ba96ea1c5521",
+        "reviewer": "site-review-lpiJ85GucSK415wqN4VQDahV4l_N842Wtcp8kVGcXeA",
+        "source_sha256": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7",
+        "target_digest": "587085c8b6eb23177187fabeafc7ebe370ad9e83e9aa408b8e839aea0ef1e62f"
+      },
+      "source": {
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 17, Lemma 5.3",
+        "path": "README.md",
+        "prior_credit": "Dubin and Peled prove Lemma 5.3 by descending a decomposition tree.",
+        "revision": "fb85e4b0c4d2dfd7f3f277181d38ba96ea1c5521",
+        "sha256": "509ce557d782e93c27b2096f57535bfb3068c10876d20a0170a2c04c5175e8e7"
+      },
+      "state": "ready",
+      "target_digest": "587085c8b6eb23177187fabeafc7ebe370ad9e83e9aa408b8e839aea0ef1e62f"
     }
   }
 }
